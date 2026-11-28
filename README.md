@@ -52,5 +52,7 @@ de dados fictícios utilizando Python e Fernet.
 
 
 
-https://github.com/user-attachments/assets/f9cbf4b8-2269-468e-8b6c-5d1f517ee8de
+https://github.com/user-attachments/assets/d722b48c-3ca1-4be4-8596-d4c9a304cc4f
+
+
 
