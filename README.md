@@ -44,3 +44,13 @@ O projeto utiliza dados fictícios e possui finalidade exclusivamente educaciona
 ## ⚠️ Aviso legal
 
 Projeto exclusivamente educacional, não destrutivo e direcionado ao aprendizado de Cibersegurança e Blue Team.
+
+## 🎥 Demonstração prática
+
+Demonstração do processo de criptografia e recuperação
+de dados fictícios utilizando Python e Fernet.
+
+
+
+https://github.com/user-attachments/assets/f9cbf4b8-2269-468e-8b6c-5d1f517ee8de
+
