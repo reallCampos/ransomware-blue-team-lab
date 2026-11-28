@@ -41,21 +41,6 @@ O projeto utiliza dados fictícios e possui finalidade exclusivamente educaciona
 - Confidencialidade e integridade.
 - Recuperação de dados.
 
-## 🛡️ MITRE ATT&CK
-
-Referência conceitual:
-
-- Técnica: T1486 — Data Encrypted for Impact.
-- Tática: Impact — TA0040.
-
-## 📈 Melhorias futuras
-
-- Monitoramento com Sysmon.
-- Análise de logs.
-- Integração com SIEM Wazuh.
-- Detecção de ameaças.
-- Resposta a incidentes.
-
 ## ⚠️ Aviso legal
 
 Projeto exclusivamente educacional, não destrutivo e direcionado ao aprendizado de Cibersegurança e Blue Team.
