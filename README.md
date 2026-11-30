@@ -33,13 +33,3 @@ Laboratório prático de Cibersegurança desenvolvido em Python, com foco na sim
 ## ⚠️ Aviso Legal
 
 Este projeto possui finalidade exclusivamente educacional. As simulações devem ser realizadas em ambientes controlados e autorizados, sem comprometer sistemas ou informações reais.
-
-## 👨‍💻 Autor
-
-**Diogo B. Campos**
-
-[GitHub](https://github.com/reallCampos)
-
----
-
-**Compreender ameaças para desenvolver melhores estratégias de defesa.**
